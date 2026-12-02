@@ -1,0 +1,1145 @@
+[
+  {
+    "cca3": "AUS",
+    "cca2": "AU",
+    "name": {
+      "common": "Australia",
+      "official": "Commonwealth of Australia",
+      "native": {
+        "eng": {
+          "official": "Commonwealth of Australia",
+          "common": "Australia"
+        }
+      }
+    },
+    "translations": {
+      "ara": {
+        "official": "كومونولث أستراليا",
+        "common": "أستراليا"
+      },
+      "ces": {
+        "official": "Australské společenství",
+        "common": "Austrálie"
+      },
+      "deu": {
+        "official": "Commonwealth Australien",
+        "common": "Australien"
+      },
+      "est": {
+        "official": "Austraalia Ühendus",
+        "common": "Austraalia"
+      },
+      "fin": {
+        "official": "Australian liittovaltio",
+        "common": "Australia"
+      },
+      "fra": {
+        "official": "Australie",
+        "common": "Australie"
+      },
+      "hrv": {
+        "official": "Commonwealth of Australia",
+        "common": "Australija"
+      },
+      "hun": {
+        "official": "Ausztrál Államszövetség",
+        "common": "Ausztrália"
+      },
+      "ita": {
+        "official": "Commonwealth dell'Australia",
+        "common": "Australia"
+      },
+      "jpn": {
+        "official": "オーストラリア連邦",
+        "common": "オーストラリア"
+      },
+      "kor": {
+        "official": "오스트레일리아 연방",
+        "common": "호주"
+      },
+      "nld": {
+        "official": "Gemenebest van Australië",
+        "common": "Australië"
+      },
+      "per": {
+        "official": "قلمرو همسود استرالیا",
+        "common": "استرالیا"
+      },
+      "pol": {
+        "official": "Związek Australijski",
+        "common": "Australia"
+      },
+      "por": {
+        "official": "Comunidade da Austrália",
+        "common": "Austrália"
+      },
+      "rus": {
+        "official": "Содружество Австралии",
+        "common": "Австралия"
+      },
+      "slk": {
+        "official": "Austrálsky zväz",
+        "common": "Austrália"
+      },
+      "spa": {
+        "official": "Mancomunidad de Australia",
+        "common": "Australia"
+      },
+      "srp": {
+        "official": "Komonvelt Australija",
+        "common": "Australija"
+      },
+      "swe": {
+        "official": "Australiska statsförbundet",
+        "common": "Australien"
+      },
+      "tur": {
+        "official": "Avustralya Federal Devleti",
+        "common": "Avustralya"
+      },
+      "urd": {
+        "official": "دولتِ مشترکہ آسٹریلیا",
+        "common": "آسٹریلیا"
+      },
+      "zho": {
+        "official": "澳大利亚联邦",
+        "common": "澳大利亚"
+      }
+    },
+    "capital": [
+      "Canberra"
+    ],
+    "region": "Oceania",
+    "area": 7692024,
+    "landlocked": false,
+    "borders": [],
+    "latlng": [
+      -27,
+      133
+    ]
+  },
+  {
+    "cca3": "CHN",
+    "cca2": "CN",
+    "name": {
+      "common": "China",
+      "official": "People's Republic of China",
+      "native": {
+        "zho": {
+          "official": "中华人民共和国",
+          "common": "中国"
+        }
+      }
+    },
+    "translations": {
+      "ara": {
+        "official": "جمهورية الصين الشعبية",
+        "common": "الصين"
+      },
+      "ces": {
+        "official": "Čínská lidová republika",
+        "common": "Čína"
+      },
+      "deu": {
+        "official": "Volksrepublik China",
+        "common": "China"
+      },
+      "est": {
+        "official": "Hiina Rahvavabariik",
+        "common": "Hiina"
+      },
+      "fin": {
+        "official": "Kiinan kansantasavalta",
+        "common": "Kiina"
+      },
+      "fra": {
+        "official": "République populaire de Chine",
+        "common": "Chine"
+      },
+      "hrv": {
+        "official": "Narodna Republika Kina",
+        "common": "Kina"
+      },
+      "hun": {
+        "official": "Kínai Népköztársaság",
+        "common": "Kína"
+      },
+      "ita": {
+        "official": "Repubblica popolare cinese",
+        "common": "Cina"
+      },
+      "jpn": {
+        "official": "中華人民共和国",
+        "common": "中国"
+      },
+      "kor": {
+        "official": "중화인민공화국",
+        "common": "중국"
+      },
+      "nld": {
+        "official": "Volksrepubliek China",
+        "common": "China"
+      },
+      "per": {
+        "official": "جمهوری خلق چین",
+        "common": "چین"
+      },
+      "pol": {
+        "official": "Chińska Republika Ludowa",
+        "common": "Chiny"
+      },
+      "por": {
+        "official": "República Popular da China",
+        "common": "China"
+      },
+      "rus": {
+        "official": "Народная Республика Китай",
+        "common": "Китай"
+      },
+      "slk": {
+        "official": "Čínska ľudová republika",
+        "common": "Čína"
+      },
+      "spa": {
+        "official": "República Popular de China",
+        "common": "China"
+      },
+      "srp": {
+        "official": "Narodna Republika Kina",
+        "common": "Kina"
+      },
+      "swe": {
+        "official": "Folkrepubliken Kina",
+        "common": "Kina"
+      },
+      "tur": {
+        "official": "çin Halk Cumhuriyeti",
+        "common": "çin"
+      },
+      "urd": {
+        "official": "عوامی جمہوریہ چین",
+        "common": "چین"
+      },
+      "zho": {
+        "official": "中华人民共和国",
+        "common": "中国"
+      }
+    },
+    "capital": [
+      "Beijing"
+    ],
+    "region": "Asia",
+    "area": 9706961,
+    "landlocked": false,
+    "borders": [
+      "AFG",
+      "BTN",
+      "MMR",
+      "HKG",
+      "IND",
+      "KAZ",
+      "NPL",
+      "PRK",
+      "KGZ",
+      "LAO",
+      "MAC",
+      "MNG",
+      "PAK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "latlng": [
+      35,
+      105
+    ]
+  },
+  {
+    "cca3": "GBR",
+    "cca2": "GB",
+    "name": {
+      "common": "United Kingdom",
+      "official": "United Kingdom of Great Britain and Northern Ireland",
+      "native": {
+        "eng": {
+          "official": "United Kingdom of Great Britain and Northern Ireland",
+          "common": "United Kingdom"
+        }
+      }
+    },
+    "translations": {
+      "ara": {
+        "official": "المملكة المتحدة لبريطانيا العظمى وايرلندا الشمالية",
+        "common": "المملكة المتحدة"
+      },
+      "ces": {
+        "official": "Spojené království Velké Británie a Severního Irska",
+        "common": "Spojené království"
+      },
+      "deu": {
+        "official": "Vereinigtes Königreich Großbritannien und Nordirland",
+        "common": "Vereinigtes Königreich"
+      },
+      "est": {
+        "official": "Suurbritannia ja Põhja-Iiri Ühendkuningriik",
+        "common": "Suurbritannia"
+      },
+      "fin": {
+        "official": "Ison-Britannian ja Pohjois-Irlannin yhdistynyt kuningaskunta",
+        "common": "Yhdistynyt kuningaskunta"
+      },
+      "fra": {
+        "official": "Royaume-Uni de Grande-Bretagne et d'Irlande du Nord",
+        "common": "Royaume-Uni"
+      },
+      "hrv": {
+        "official": "Ujedinjeno Kraljevstvo Velike Britanije i Sjeverne Irske",
+        "common": "Ujedinjeno Kraljevstvo"
+      },
+      "hun": {
+        "official": "Nagy-Britannia és Észak-Írország Egyesült Királysága",
+        "common": "Egyesült Királyság"
+      },
+      "ita": {
+        "official": "Regno Unito di Gran Bretagna e Irlanda del Nord",
+        "common": "Regno Unito"
+      },
+      "jpn": {
+        "official": "グレートブリテン及び北アイルランド連合王国",
+        "common": "イギリス"
+      },
+      "kor": {
+        "official": "그레이트브리튼 북아일랜드 연합 왕국",
+        "common": "영국"
+      },
+      "nld": {
+        "official": "Verenigd Koninkrijk van Groot-Brittannië en Noord-Ierland",
+        "common": "Verenigd Koninkrijk"
+      },
+      "per": {
+        "official": "پادشاهی متحد بریتانیای کبیر و ایرلند شمالی",
+        "common": "انگلیس"
+      },
+      "pol": {
+        "official": "Zjednoczone Królestwo Wielkiej Brytanii i Irlandii Północnej",
+        "common": "Zjednoczone Królestwo"
+      },
+      "por": {
+        "official": "Reino Unido da Grã-Bretanha e Irlanda do Norte",
+        "common": "Reino Unido"
+      },
+      "rus": {
+        "official": "Соединенное Королевство Великобритании и Северной Ирландии",
+        "common": "Великобритания"
+      },
+      "slk": {
+        "official": "Spojené kráľovstvo Veľkej Británie a SevernéhoÌrska",
+        "common": "Veľká Británia (Spojené kráľovstvo)"
+      },
+      "spa": {
+        "official": "Reino Unido de Gran Bretaña e Irlanda del Norte",
+        "common": "Reino Unido"
+      },
+      "srp": {
+        "official": "Ujedinjeno Kraljevstvo Velike Britanije i Severne Irske",
+        "common": "Ujedinjeno Kraljevstvo"
+      },
+      "swe": {
+        "official": "Förenade konungariket Storbritannien och Nordirland",
+        "common": "Storbritannien"
+      },
+      "tur": {
+        "official": "Büyük Britanya ve Kuzey İrlanda Birleşik Krallığı",
+        "common": "Birleşik Krallık"
+      },
+      "urd": {
+        "official": "مملکتِ متحدہ برطانیہ عظمی و شمالی آئرلینڈ",
+        "common": "مملکتِ متحدہ"
+      },
+      "zho": {
+        "official": "大不列颠及北爱尔兰联合王国",
+        "common": "英国"
+      }
+    },
+    "capital": [
+      "London"
+    ],
+    "region": "Europe",
+    "area": 242900,
+    "landlocked": false,
+    "borders": [
+      "IRL"
+    ],
+    "latlng": [
+      54,
+      -2
+    ]
+  },
+  {
+    "cca3": "JPN",
+    "cca2": "JP",
+    "name": {
+      "common": "Japan",
+      "official": "Japan",
+      "native": {
+        "jpn": {
+          "official": "日本",
+          "common": "日本"
+        }
+      }
+    },
+    "translations": {
+      "ara": {
+        "official": "اليابان",
+        "common": "اليابان"
+      },
+      "ces": {
+        "official": "Japonsko",
+        "common": "Japonsko"
+      },
+      "deu": {
+        "official": "Japan",
+        "common": "Japan"
+      },
+      "est": {
+        "official": "Jaapan",
+        "common": "Jaapan"
+      },
+      "fin": {
+        "official": "Japani",
+        "common": "Japani"
+      },
+      "fra": {
+        "official": "Japon",
+        "common": "Japon"
+      },
+      "hrv": {
+        "official": "Japan",
+        "common": "Japan"
+      },
+      "hun": {
+        "official": "Japán",
+        "common": "Japán"
+      },
+      "ita": {
+        "official": "Giappone",
+        "common": "Giappone"
+      },
+      "jpn": {
+        "official": "日本国",
+        "common": "日本"
+      },
+      "kor": {
+        "official": "일본국",
+        "common": "일본"
+      },
+      "nld": {
+        "official": "Japan",
+        "common": "Japan"
+      },
+      "per": {
+        "official": "ژاپن",
+        "common": "ژاپن"
+      },
+      "pol": {
+        "official": "Japonia",
+        "common": "Japonia"
+      },
+      "por": {
+        "official": "Japão",
+        "common": "Japão"
+      },
+      "rus": {
+        "official": "Япония",
+        "common": "Япония"
+      },
+      "slk": {
+        "official": "Japonsko",
+        "common": "Japonsko"
+      },
+      "spa": {
+        "official": "Japón",
+        "common": "Japón"
+      },
+      "srp": {
+        "official": "Japan",
+        "common": "Japan"
+      },
+      "swe": {
+        "official": "Japan",
+        "common": "Japan"
+      },
+      "tur": {
+        "official": "Japonya",
+        "common": "Japonya"
+      },
+      "urd": {
+        "official": "جاپان",
+        "common": "جاپان"
+      },
+      "zho": {
+        "official": "日本国",
+        "common": "日本"
+      }
+    },
+    "capital": [
+      "Tokyo"
+    ],
+    "region": "Asia",
+    "area": 377930,
+    "landlocked": false,
+    "borders": [],
+    "latlng": [
+      36,
+      138
+    ]
+  },
+  {
+    "cca3": "KAZ",
+    "cca2": "KZ",
+    "name": {
+      "common": "Kazakhstan",
+      "official": "Republic of Kazakhstan",
+      "native": {
+        "kaz": {
+          "official": "Қазақстан Республикасы",
+          "common": "Қазақстан"
+        },
+        "rus": {
+          "official": "Республика Казахстан",
+          "common": "Казахстан"
+        }
+      }
+    },
+    "translations": {
+      "ara": {
+        "official": "جمهورية كازاخستان",
+        "common": "كازاخستان"
+      },
+      "ces": {
+        "official": "Republika Kazachstán",
+        "common": "Kazachstán"
+      },
+      "deu": {
+        "official": "Republik Kasachstan",
+        "common": "Kasachstan"
+      },
+      "est": {
+        "official": "Kasahstani Vabariik",
+        "common": "Kasahstan"
+      },
+      "fin": {
+        "official": "Kazakstanin tasavalta",
+        "common": "Kazakstan"
+      },
+      "fra": {
+        "official": "République du Kazakhstan",
+        "common": "Kazakhstan"
+      },
+      "hrv": {
+        "official": "Republika Kazahstan",
+        "common": "Kazahstan"
+      },
+      "hun": {
+        "official": "Kazah Köztársaság",
+        "common": "Kazahsztán"
+      },
+      "ita": {
+        "official": "Repubblica del Kazakhstan",
+        "common": "Kazakistan"
+      },
+      "jpn": {
+        "official": "カザフスタン共和国",
+        "common": "カザフスタン"
+      },
+      "kor": {
+        "official": "카자흐스탄 공화국",
+        "common": "카자흐스탄"
+      },
+      "nld": {
+        "official": "Republiek Kazachstan",
+        "common": "Kazachstan"
+      },
+      "per": {
+        "official": "جمهوری قزاقستان",
+        "common": "قزاقستان"
+      },
+      "pol": {
+        "official": "Republika Kazachstanu",
+        "common": "Kazachstan"
+      },
+      "por": {
+        "official": "República do Cazaquistão",
+        "common": "Cazaquistão"
+      },
+      "rus": {
+        "official": "Республика Казахстан",
+        "common": "Казахстан"
+      },
+      "slk": {
+        "official": "Kazašská republika",
+        "common": "Kazachstan"
+      },
+      "spa": {
+        "official": "República de Kazajstán",
+        "common": "Kazajistán"
+      },
+      "srp": {
+        "official": "Republika Kazahstan",
+        "common": "Kazahstan"
+      },
+      "swe": {
+        "official": "Republiken Kazakstan",
+        "common": "Kazakstan"
+      },
+      "tur": {
+        "official": "Kazakistan Cumhuriyeti",
+        "common": "Kazakistan"
+      },
+      "urd": {
+        "official": "جمہوریہ قازقستان",
+        "common": "قازقستان"
+      },
+      "zho": {
+        "official": "哈萨克斯坦共和国",
+        "common": "哈萨克斯坦"
+      }
+    },
+    "capital": [
+      "Astana"
+    ],
+    "region": "Asia",
+    "area": 2724900,
+    "landlocked": true,
+    "borders": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ],
+    "latlng": [
+      48,
+      68
+    ]
+  },
+  {
+    "cca3": "KGZ",
+    "cca2": "KG",
+    "name": {
+      "common": "Kyrgyzstan",
+      "official": "Kyrgyz Republic",
+      "native": {
+        "kir": {
+          "official": "Кыргыз Республикасы",
+          "common": "Кыргызстан"
+        },
+        "rus": {
+          "official": "Кыргызская Республика",
+          "common": "Киргизия"
+        }
+      }
+    },
+    "translations": {
+      "ara": {
+        "official": "الجمهورية القيرغيزية",
+        "common": "قيرغيزستان"
+      },
+      "ces": {
+        "official": "Kyrgyzská republika",
+        "common": "Kyrgyzstán"
+      },
+      "deu": {
+        "official": "Kirgisische Republik",
+        "common": "Kirgisistan"
+      },
+      "est": {
+        "official": "Kirgiisi Vabariik",
+        "common": "Kõrgõzstan"
+      },
+      "fin": {
+        "official": "Kirgisian tasavalta",
+        "common": "Kirgisia"
+      },
+      "fra": {
+        "official": "République kirghize",
+        "common": "Kirghizistan"
+      },
+      "hrv": {
+        "official": "Kirgistanu",
+        "common": "Kirgistan"
+      },
+      "hun": {
+        "official": "Kirgiz Köztársaság",
+        "common": "Kirgizisztán"
+      },
+      "ita": {
+        "official": "Kirghizistan",
+        "common": "Kirghizistan"
+      },
+      "jpn": {
+        "official": "キルギス共和国",
+        "common": "キルギス"
+      },
+      "kor": {
+        "official": "키르기스 공화국",
+        "common": "키르기스스탄"
+      },
+      "nld": {
+        "official": "Kirgizische Republiek",
+        "common": "Kirgizië"
+      },
+      "per": {
+        "official": "جمهوری قِرقیزستان",
+        "common": "قرقیزستان"
+      },
+      "pol": {
+        "official": "Republika Kirgiska",
+        "common": "Kirgistan"
+      },
+      "por": {
+        "official": "República do Quirguistão",
+        "common": "Quirguistão"
+      },
+      "rus": {
+        "official": "Кыргызская Республика",
+        "common": "Киргизия"
+      },
+      "slk": {
+        "official": "Kirgizská republika",
+        "common": "Kirgizsko"
+      },
+      "spa": {
+        "official": "República Kirguisa",
+        "common": "Kirguizistán"
+      },
+      "srp": {
+        "official": "Kirgiska Republika",
+        "common": "Kirgistan"
+      },
+      "swe": {
+        "official": "Republiken Kirgizistan",
+        "common": "Kirgizistan"
+      },
+      "tur": {
+        "official": "Kırgız Cumhuriyeti",
+        "common": "Kırgızistan"
+      },
+      "urd": {
+        "official": "جمہوریہ کرغیزستان",
+        "common": "کرغیزستان"
+      },
+      "zho": {
+        "official": "吉尔吉斯斯坦共和国",
+        "common": "吉尔吉斯斯坦"
+      }
+    },
+    "capital": [
+      "Bishkek"
+    ],
+    "region": "Asia",
+    "area": 199951,
+    "landlocked": true,
+    "borders": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ],
+    "latlng": [
+      41,
+      75
+    ]
+  },
+  {
+    "cca3": "RUS",
+    "cca2": "RU",
+    "name": {
+      "common": "Russia",
+      "official": "Russian Federation",
+      "native": {
+        "rus": {
+          "official": "Российская Федерация",
+          "common": "Россия"
+        }
+      }
+    },
+    "translations": {
+      "ara": {
+        "official": "روسيا الاتحادية",
+        "common": "روسيا"
+      },
+      "ces": {
+        "official": "Ruská federace",
+        "common": "Rusko"
+      },
+      "deu": {
+        "official": "Russische Föderation",
+        "common": "Russland"
+      },
+      "est": {
+        "official": "Venemaa Föderatsioon",
+        "common": "Venemaa"
+      },
+      "fin": {
+        "official": "Venäjän federaatio",
+        "common": "Venäjä"
+      },
+      "fra": {
+        "official": "Fédération de Russie",
+        "common": "Russie"
+      },
+      "hrv": {
+        "official": "Ruska Federacija",
+        "common": "Rusija"
+      },
+      "hun": {
+        "official": "Oroszországi Föderáció",
+        "common": "Oroszország"
+      },
+      "ita": {
+        "official": "Federazione russa",
+        "common": "Russia"
+      },
+      "jpn": {
+        "official": "ロシア連邦",
+        "common": "ロシア"
+      },
+      "kor": {
+        "official": "러시아 연방",
+        "common": "러시아"
+      },
+      "nld": {
+        "official": "Russische Federatie",
+        "common": "Rusland"
+      },
+      "per": {
+        "official": "فدراسیون روسیه",
+        "common": "روسیه"
+      },
+      "pol": {
+        "official": "Federacja Rosyjska",
+        "common": "Rosja"
+      },
+      "por": {
+        "official": "Federação Russa",
+        "common": "Rússia"
+      },
+      "rus": {
+        "official": "Российская Федерация",
+        "common": "Россия"
+      },
+      "slk": {
+        "official": "Ruská federácia",
+        "common": "Rusko"
+      },
+      "spa": {
+        "official": "Federación de Rusia",
+        "common": "Rusia"
+      },
+      "srp": {
+        "official": "Ruska Federacija",
+        "common": "Rusija"
+      },
+      "swe": {
+        "official": "Ryska federationen",
+        "common": "Ryssland"
+      },
+      "tur": {
+        "official": "Rusya Federasyonu",
+        "common": "Rusya"
+      },
+      "urd": {
+        "official": "روسی وفاق",
+        "common": "روس"
+      },
+      "zho": {
+        "official": "俄罗斯联邦",
+        "common": "俄罗斯"
+      }
+    },
+    "capital": [
+      "Moscow"
+    ],
+    "region": "Europe",
+    "area": 17098242,
+    "landlocked": false,
+    "borders": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "PRK",
+      "LVA",
+      "LTU",
+      "MNG",
+      "NOR",
+      "POL",
+      "UKR"
+    ],
+    "latlng": [
+      60,
+      100
+    ]
+  },
+  {
+    "cca3": "TKM",
+    "cca2": "TM",
+    "name": {
+      "common": "Turkmenistan",
+      "official": "Turkmenistan",
+      "native": {
+        "rus": {
+          "official": "Туркменистан",
+          "common": "Туркмения"
+        },
+        "tuk": {
+          "official": "Türkmenistan",
+          "common": "Türkmenistan"
+        }
+      }
+    },
+    "translations": {
+      "ara": {
+        "official": "تركمانستان",
+        "common": "تركمانستان"
+      },
+      "ces": {
+        "official": "Turkmenistán",
+        "common": "Turkmenistán"
+      },
+      "deu": {
+        "official": "Turkmenistan",
+        "common": "Turkmenistan"
+      },
+      "est": {
+        "official": "Türkmenistan",
+        "common": "Türkmenistan"
+      },
+      "fin": {
+        "official": "Turkmenistan",
+        "common": "Turkmenistan"
+      },
+      "fra": {
+        "official": "Turkménistan",
+        "common": "Turkménistan"
+      },
+      "hrv": {
+        "official": "Turkmenistan",
+        "common": "Turkmenistan"
+      },
+      "hun": {
+        "official": "Türkmén Köztársaság",
+        "common": "Türkmenisztán"
+      },
+      "ita": {
+        "official": "Turkmenistan",
+        "common": "Turkmenistan"
+      },
+      "jpn": {
+        "official": "トルクメニスタン",
+        "common": "トルクメニスタン"
+      },
+      "kor": {
+        "official": "투르크메니스탄",
+        "common": "투르크메니스탄"
+      },
+      "nld": {
+        "official": "Turkmenistan",
+        "common": "Turkmenistan"
+      },
+      "per": {
+        "official": "جمهوری خلق ترکمنستان",
+        "common": "ترکمنستان"
+      },
+      "pol": {
+        "official": "Republika Turkmenistanu",
+        "common": "Turkmenistan"
+      },
+      "por": {
+        "official": "Turcomenistão",
+        "common": "Turquemenistão"
+      },
+      "rus": {
+        "official": "Туркменистан",
+        "common": "Туркмения"
+      },
+      "slk": {
+        "official": "Turkménsko",
+        "common": "Turkménsko"
+      },
+      "spa": {
+        "official": "Turkmenistán",
+        "common": "Turkmenistán"
+      },
+      "srp": {
+        "official": "Turkmenistan",
+        "common": "Turkmenistan"
+      },
+      "swe": {
+        "official": "Turkmenistan",
+        "common": "Turkmenistan"
+      },
+      "tur": {
+        "official": "Türkmenistan",
+        "common": "Türkmenistan"
+      },
+      "urd": {
+        "official": "ترکمانستان",
+        "common": "ترکمانستان"
+      },
+      "zho": {
+        "official": "土库曼斯坦",
+        "common": "土库曼斯坦"
+      }
+    },
+    "capital": [
+      "Ashgabat"
+    ],
+    "region": "Asia",
+    "area": 488100,
+    "landlocked": true,
+    "borders": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ],
+    "latlng": [
+      40,
+      60
+    ]
+  },
+  {
+    "cca3": "UZB",
+    "cca2": "UZ",
+    "name": {
+      "common": "Uzbekistan",
+      "official": "Republic of Uzbekistan",
+      "native": {
+        "rus": {
+          "official": "Республика Узбекистан",
+          "common": "Узбекистан"
+        },
+        "uzb": {
+          "official": "O'zbekiston Respublikasi",
+          "common": "O‘zbekiston"
+        }
+      }
+    },
+    "translations": {
+      "ara": {
+        "official": "جمهورية أوزباكستان",
+        "common": "أوزباكستان"
+      },
+      "ces": {
+        "official": "Republika Uzbekistán",
+        "common": "Uzbekistán"
+      },
+      "deu": {
+        "official": "Republik Usbekistan",
+        "common": "Usbekistan"
+      },
+      "est": {
+        "official": "Usbekistani Vabariik",
+        "common": "Usbekistan"
+      },
+      "fin": {
+        "official": "Uzbekistanin tasavalta",
+        "common": "Uzbekistan"
+      },
+      "fra": {
+        "official": "République d'Ouzbékistan",
+        "common": "Ouzbékistan"
+      },
+      "hrv": {
+        "official": "Republika Uzbekistan",
+        "common": "Uzbekistan"
+      },
+      "hun": {
+        "official": "Üzbég Köztársaság",
+        "common": "Üzbegisztán"
+      },
+      "ita": {
+        "official": "Repubblica di Uzbekistan",
+        "common": "Uzbekistan"
+      },
+      "jpn": {
+        "official": "ウズベキスタン共和国",
+        "common": "ウズベキスタン"
+      },
+      "kor": {
+        "official": "우즈베키스탄 공화국",
+        "common": "우즈베키스탄"
+      },
+      "nld": {
+        "official": "Republiek Oezbekistan",
+        "common": "Oezbekistan"
+      },
+      "per": {
+        "official": "جمهوری ازبکستان",
+        "common": "ازبکستان"
+      },
+      "pol": {
+        "official": "Republika Uzbekistanu",
+        "common": "Uzbekistan"
+      },
+      "por": {
+        "official": "República do Usbequistão",
+        "common": "Uzbequistão"
+      },
+      "rus": {
+        "official": "Республика Узбекистан",
+        "common": "Узбекистан"
+      },
+      "slk": {
+        "official": "Uzbecká republika",
+        "common": "Uzbekistan"
+      },
+      "spa": {
+        "official": "República de Uzbekistán",
+        "common": "Uzbekistán"
+      },
+      "srp": {
+        "official": "Republika Uzbekistan",
+        "common": "Uzbekistan"
+      },
+      "swe": {
+        "official": "Republiken Uzbekistan",
+        "common": "Uzbekistan"
+      },
+      "tur": {
+        "official": "özbekistan Cumhuriyeti",
+        "common": "özbekistan"
+      },
+      "urd": {
+        "official": "جمہوریہ ازبکستان",
+        "common": "ازبکستان"
+      },
+      "zho": {
+        "official": "乌兹别克斯坦共和国",
+        "common": "乌兹别克斯坦"
+      }
+    },
+    "capital": [
+      "Tashkent"
+    ],
+    "region": "Asia",
+    "area": 447400,
+    "landlocked": true,
+    "borders": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ],
+    "latlng": [
+      41,
+      64
+    ]
+  }
+]
