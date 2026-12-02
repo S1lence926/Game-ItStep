@@ -146,10 +146,7 @@ export function dailyIndex(dateISO, n) {
 
 export function scoreGame({ finished, steps, optimal, hints }) {
   if (!finished) return 0;
-  const safeSteps = Number.isFinite(steps) ? steps : 0;
-  const safeOptimal = Number.isFinite(optimal) ? optimal : 0;
-  const safeHints = Number.isFinite(hints) ? hints : 0;
-  return Math.max(100, 1000 - 150 * (safeSteps - safeOptimal) - 100 * safeHints);
+  return Math.max(100, 1000 - 150 * (steps - optimal) - 100 * hints);
 }
 
 export const initialGame = {
@@ -167,8 +164,7 @@ export function gameReducer(state, action, graph) {
   switch (action.type) {
     case 'START': {
       if (
-        state.status !== 'idle'
-        || action.from === action.to
+        action.from === action.to
         || !(graph instanceof Map)
         || !graph.has(action.from)
         || !graph.has(action.to)

@@ -98,6 +98,11 @@ describe('game reducer', () => {
     expect(gameReducer(initialGame, { type: 'START', from: 'KAZ', to: 'KAZ' }, graph)).toBe(initialGame);
   });
 
+  it('allows START to replace a playing game', () => {
+    const playing = gameReducer(initialGame, { type: 'START', from: 'KAZ', to: 'RUS' }, graph);
+    expect(gameReducer(playing, { type: 'START', from: 'CHN', to: 'UZB' }, graph).from).toBe('CHN');
+  });
+
   it('moves only to neighbors and detects victory', () => {
     const started = gameReducer(initialGame, { type: 'START', from: 'KAZ', to: 'RUS' }, graph);
     expect(gameReducer(started, { type: 'MOVE', to: 'AUS' }, graph)).toBe(started);
